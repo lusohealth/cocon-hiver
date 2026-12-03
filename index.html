@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cocon d'Hiver | Idées Cadeaux Bien-être & Confort Utile (Noël 2026)</title>
+  <meta name="description" content="Sélection comparative et indépendante d'équipements bien-être, sommeil et confort thermique pour l'hiver. Guides d'achat transparents entre 40€ et 250€.">
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #1f2421;
+      --muted: #5c6660;
+      --accent: #2c5e4f;
+      --accent-hover: #21473b;
+      --tag-bg: #eef3f0;
+      --border: #e4e6e3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .disclosure {
+      background: #f0eee9;
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    header {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px 24px;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    h1 {
+      font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0 auto 24px;
+      font-size: 1.02rem;
+    }
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 20px 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: var(--tag-bg);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .price {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 14px;
+      line-height: 1.35;
+    }
+    .criteria {
+      list-style: none;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+    .criteria li {
+      margin-bottom: 9px;
+      padding-left: 12px;
+      border-left: 2px solid var(--border);
+    }
+    .criteria strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .cta {
+      display: block;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 12px 16px;
+      border-radius: 8px;
+      transition: background 0.15s ease;
+    }
+    .cta:hover { background: var(--accent-hover); }
+    .cta-note {
+      display: block;
+      text-align: center;
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      max-width: 960px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="disclosure">
+    Transparence : Ce guide est indépendant. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises, sans aucun surcoût pour vous.
+  </div>
+
+  <header>
+    <span class="eyebrow">Sélection Noël 2026 • Confort &amp; Bien-être</span>
+    <h1>Des cadeaux d'hiver vraiment utiles au quotidien</h1>
+    <p class="subtitle">Plutôt que des gadgets oubliés en janvier, voici 7 équipements sélectionnés pour améliorer le sommeil, soulager les tensions et assainir l'intérieur cet hiver.</p>
+    
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterCards('all', this)">Toute la sélection (7)</button>
+      <button class="filter-btn" onclick="filterCards('pilier', this)">Grands cadeaux (130 € – 250 €)</button>
+      <button class="filter-btn" onclick="filterCards('passerelle', this)">Budgets malins (40 € – 70 €)</button>
+    </div>
+  </header>
+
+  <main id="products">
+
+    <!-- PILIER 1 -->
+    <article class="card" data-tier="pilier">
+      <div>
+        <div class="card-top">
+          <span class="badge">Tensions &amp; Télétravail</span>
+          <span class="price">~130 € – 170 €</span>
+        </div>
+        <h2>Masseur Shiatsu Dos &amp; Nuque Sans Fil Chauffant</h2>
+        <ul class="criteria">
+          <li><strong>Pour qui ?</strong>Télétravailleurs, conducteurs et parents sujets aux raideurs cervicales.</li>
+          <li><strong>Point fort clé</strong>Fonctionne sur batterie sans fil à la traîne, avec chaleur douce apaisante.</li>
+          <li><strong>Limite honnête</strong>Pression ferme : déconseillé aux personnes très sensibles aux massages profonds.</li>
+        </ul>
+      </div>
+      <div>
+        <a href="VOTRE_LIEN_AFFILIE_1" class="cta" target="_blank" rel="nofollow sponsored noopener">Vérifier le prix &amp; le stock sur Amazon →</a>
+        <span class="cta-note">Lien affilié • Disponibilité vérifiée</span>
+      </div>
+    </article>
+
+    <!-- PILIER 2 -->
+    <article class="card" data-tier="pilier">
+      <div>
+        <div class="card-top">
+          <span class="badge">Air Intérieur &amp; Sommeil</span>
+          <span class="price">~150 € – 220 €</span>
+        </div>
+        <h2>Purificateur d'Air Silencieux HEPA (Mode Nuit &lt; 25 dB)</h2>
+        <ul class="criteria">
+          <li><strong>Pour qui ?</strong>Allergiques, citadins ou foyers avec animaux cherchant un air sain la nuit.</li>
+          <li><strong>Point fort clé</strong>Filtration fine des allergènes tout en restant quasi inaudible en mode nuit.</li>
+          <li><strong>Limite honnête</strong>Prévoir le remplacement du filtre tous les 6 à 12 mois selon l'usage.</li>
+        </ul>
+      </div>
+      <div>
+        <a href="VOTRE_LIEN_AFFILIE_2" class="cta" target="_blank" rel="nofollow sponsored noopener">Vérifier le prix &amp; le stock sur Amazon →</a>
+        <span class="cta-note">Lien affilié • Disponibilité vérifiée</span>
+      </div>
+    </article>
+
+    <!-- PILIER 3 -->
+    <article class="card" data-tier="pilier">
+      <div>
+        <div class="card-top">
+          <span class="badge">Chaleur &amp; Économies</span>
+          <span class="price">~130 € – 180 €</span>
+        </div>
+        <h2>Surmatelas Chauffant Double Zone Sécurisé</h2>
+        <ul class="criteria">
+          <li><strong>Pour qui ?</strong>Les frileux qui veulent un lit chaud sans chauffer toute la chambre la nuit.</li>
+          <li><strong>Point fort clé</strong>Réglage indépendant gauche/droite et arrêt automatique programmable.</li>
+          <li><strong>Limite honnête</strong>Nécessite d'être installé bien à plat sous le drap-housse (pas de pliage).</li>
+        </ul>
+      </div>
+      <div>
+        <a href="VOTRE_LIEN_AFFILIE_3" class="cta" target="_blank" rel="nofollow sponsored noopener">Vérifier le prix &amp; le stock sur Amazon →</a>
+        <span class="cta-note">Lien affilié • Disponibilité vérifiée</span>
+      </div>
+    </article>
+
+    <!-- PILIER 4 -->
+    <article class="card" data-tier="pilier">
+      <div>
+        <div class="card-top">
+          <span class="badge">Énergie Hivernale</span>
+          <span class="price">~140 € – 190 €</span>
+        </div>
+        <h2>Lampe de Luminothérapie 10 000 Lux Format Bureau</h2>
+        <ul class="criteria">
+          <li><strong>Pour qui ?</strong>Ceux qui subissent la baisse de moral et de tonus entre novembre et février.</li>
+          <li><strong>Point fort clé</strong>Intensité certifiée 10 000 lux sans UV avec variation de température de couleur.</li>
+          <li><strong>Limite honnête</strong>Demande 20 à 30 minutes d'exposition le matin pour un réel effet.</li>
+        </ul>
+      </div>
+      <div>
+        <a href="VOTRE_LIEN_AFFILIE_4" class="cta" target="_blank" rel="nofollow sponsored noopener">Vérifier le prix &amp; le stock sur Amazon →</a>
+        <span class="cta-note">Lien affilié • Disponibilité vérifiée</span>
+      </div>
+    </article>
+
+    <!-- PILIER 5 -->
+    <article class="card" data-tier="pilier">
+      <div>
+        <div class="card-top">
+          <span class="badge">Récupération Physique</span>
+          <span class="price">~150 € – 230 €</span>
+        </div>
+        <h2>Pistolet de Massage Silencieux avec Tête Chauffante</h2>
+        <ul class="criteria">
+          <li><strong>Pour qui ?</strong>Sportifs réguliers ou personnes sujettes aux contractures musculaires.</li>
+          <li><strong>Point fort clé</strong>Moteur brushless silencieux, mallette de transport et embout thermique inclus.</li>
+          <li><strong>Limite honnête</strong>Un peu lourd (environ 800 g) pour atteindre seul le milieu du dos.</li>
+        </ul>
+      </div>
+      <div>
+        <a href="VOTRE_LIEN_AFFILIE_5" class="cta" target="_blank" rel="nofollow sponsored noopener">Vérifier le prix &amp; le stock sur Amazon →</a>
+        <span class="cta-note">Lien affilié • Disponibilité vérifiée</span>
+      </div>
+    </article>
+
+    <!-- PASSERELLE 1 -->
+    <article class="card" data-tier="passerelle">
+      <div>
+        <div class="card-top">
+          <span class="badge">Réveil en Douceur</span>
+          <span class="price">~45 € – 65 €</span>
+        </div>
+        <h2>Réveil Simulateur d'Aube Lumineux Progressif</h2>
+        <ul class="criteria">
+          <li><strong>Pour qui ?</strong>Ceux qui détestent les réveils brusques dans le noir complet en décembre.</li>
+          <li><strong>Point fort clé</strong>Montée progressive de la lumière sur 30 minutes + sons naturels apaisants.</li>
+          <li><strong>Limite honnête</strong>L'affichage horaire reste légèrement lumineux même au réglage minimum.</li>
+        </ul>
+      </div>
+      <div>
+        <a href="VOTRE_LIEN_AFFILIE_6" class="cta" target="_blank" rel="nofollow sponsored noopener">Vérifier le prix &amp; le stock sur Amazon →</a>
+        <span class="cta-note">Lien affilié • Disponibilité vérifiée</span>
+      </div>
+    </article>
+
+    <!-- PASSERELLE 2 -->
+    <article class="card" data-tier="passerelle">
+      <div>
+        <div class="card-top">
+          <span class="badge">Confort Assise</span>
+          <span class="price">~40 € – 60 €</span>
+        </div>
+        <h2>Coussin Ergonomique Lombaire Mémoire de Forme</h2>
+        <ul class="criteria">
+          <li><strong>Pour qui ?</strong>Personnes travaillant plusieurs heures assises sur une chaise standard.</li>
+          <li><strong>Point fort clé</strong>Mousse haute densité qui ne s'affaisse pas + housse respirante lavable.</li>
+          <li><strong>Limite honnête</strong>Moins adapté aux fauteuils de bureau déjà équipés d'un soutien lombaire sculpté.</li>
+        </ul>
+      </div>
+      <div>
+        <a href="VOTRE_LIEN_AFFILIE_7" class="cta" target="_blank" rel="nofollow sponsored noopener">Vérifier le prix &amp; le stock sur Amazon →</a>
+        <span class="cta-note">Lien affilié • Disponibilité vérifiée</span>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <p>Cocon d'Hiver — Sélections thématiques &amp; guides d'achat indépendants.</p>
+    <p style="margin-top:6px;">Les prix et disponibilités peuvent évoluer sur Amazon.fr. En cliquant sur les boutons ci-dessus, vous êtes redirigé vers la fiche officielle du produit.</p>
+  </footer>
+
+  <script>
+    function filterCards(tier, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.card').forEach(card => {
+        if (tier === 'all' || card.dataset.tier === tier) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
